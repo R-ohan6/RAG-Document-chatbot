@@ -140,7 +140,10 @@ The generated answer is displayed to the user through the Streamlit chatbot inte
 
 ```text
 RAG_Chatbot/
-│
+
+│--docs/
+--vector_db/
+---.gitignore
 ├── app.py                 # Streamlit application
 │
 ├── document_process.py    # PDF loading and text splitting
@@ -153,9 +156,10 @@ RAG_Chatbot/
 │
 ├── .env                   # API key configuration
 │
-├── requirements.txt       # Project dependencies
+├── requirement.txt       # Project dependencies
 │
-└── README.md              # Project documentation
+└── README.md     
+# Project documentation
 ```
 
 Note: The FAISS database is saved separately by the application when a document is processed. It does not need to be included as a manually maintained source-code folder.
@@ -236,19 +240,6 @@ MMR balances relevance and diversity while selecting document chunks.
 - Reduces redundant retrieved chunks.
 - Provides more diverse context.
 - Can improve the information supplied to the LLM.
-
-Improvement 2: Similarity Score Threshold
-
-A similarity threshold is used to filter out chunks that are not sufficiently relevant to the user's question.
-
-This helps prevent irrelevant information from being passed to the LLM.
-
-**Benefits:**
-- Reduces irrelevant context.
-- Helps identify questions that may not be answered by the documents.
-- Can improve answer reliability.
-
-The threshold should be calibrated using actual retrieval results. Its value depends on the scoring method and embedding configuration.
 
  9. Testing and Evaluation
 
