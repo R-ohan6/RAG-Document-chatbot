@@ -1,0 +1,13 @@
+
+langchain-text-splitters
+langchain-openai
+streamlit
+langchain
+langchain-community
+langchain-core
+langchain-huggingface
+langchain-google-genai
+sentence-transformers
+faiss-cpu
+pypdf
+python-dotenv
